@@ -1,0 +1,139 @@
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.exe
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.deps.json
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.runtimeconfig.json
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.pdb
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.Dashboard.resources
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.Form1.resources
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.Login.resources
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.RegisterStudent.resources
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.AssemblyInfoInputs.cache
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.AssemblyInfo.cs
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.Up2Date
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\refint\CRUD_APP.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.pdb
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.genruntimeconfig.cache
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\ref\CRUD_APP.dll
+C:\Users\Administrator\source\repos\CRUD_APP\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.StudentList.resources
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.exe
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.deps.json
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.runtimeconfig.json
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.pdb
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.AssemblyReference.cache
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.Dashboard.resources
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.Form1.resources
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.Login.resources
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.RegisterStudent.resources
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.StudentList.resources
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.GenerateResource.cache
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.AssemblyInfoInputs.cache
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.AssemblyInfo.cs
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.CoreCompileInputs.cache
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.Up2Date
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\refint\CRUD_APP.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.pdb
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.genruntimeconfig.cache
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1A\CRUD_APP\obj\Debug\net8.0-windows\ref\CRUD_APP.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.exe
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.deps.json
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.runtimeconfig.json
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.pdb
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.AssemblyReference.cache
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.Dashboard.resources
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.Form1.resources
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.Login.resources
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.RegisterStudent.resources
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.StudentList.resources
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.GenerateResource.cache
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.AssemblyInfoInputs.cache
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.AssemblyInfo.cs
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.CoreCompileInputs.cache
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.Up2Date
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\refint\CRUD_APP.dll
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.pdb
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.genruntimeconfig.cache
+C:\Users\Student\Videos\csharp\CRUD_APP_ACT 1C\CRUD_APP\obj\Debug\net8.0-windows\ref\CRUD_APP.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.AssemblyReference.cache
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.Dashboard.resources
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.Form1.resources
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.Login.resources
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.RegisterStudent.resources
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.GenerateResource.cache
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.AssemblyInfoInputs.cache
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.AssemblyInfo.cs
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.CoreCompileInputs.cache
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\refint\CRUD_APP.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.pdb
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.exe
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.deps.json
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.runtimeconfig.json
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\CRUD_APP.pdb
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.csproj.Up2Date
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\CRUD_APP.genruntimeconfig.cache
+C:\Users\CL2~PC33\Downloads\VISUAL STUDIO NIEL\CRUD_DESIGN-main\CRUD_APP_ACT 1D\CRUD_APP\obj\Debug\net8.0-windows\ref\CRUD_APP.dll
